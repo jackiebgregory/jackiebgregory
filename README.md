@@ -8,12 +8,12 @@
 
 :computer: **Backend:** Python, Django
 
-:computer: **Databases:** SQL, PostgreSQL
+:computer: **Databases:** SQLite, PostgreSQL
 
 :computer: **DevOps/Tools:** Docker, Kubernetes, Git
 
 :computer: **Languages:** C#
 
-:blue_book: My capstone project is a book club organizing application - check out bookclub for the back end, and bookclub-client for the front end. Both are pinned below.
+:blue_book: My capstone project is a book club organizing application - check out bookclub for the back end, and bookclub-client for the front end.
 
 :paperclip: https://www.linkedin.com/in/jacqueline-b-gregory/
