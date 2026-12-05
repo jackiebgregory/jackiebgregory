@@ -1,19 +1,15 @@
-### Hi there 👋
+# Hi, I'm Jackie 👋
 
-:mortar_board: I just finished the Full Stack Web Developer Bootcamp at https://nashvillesoftwareschool.com/ (April 2021-March 2022, part-time). 
+I'm a backend software engineer on Ingram Content Group's title metadata team, where I work with publisher ONIX feeds every day.
 
-**Tech Stack:**
+Before engineering, I spent 15 years as a teacher, school librarian and instructional designer, and five years as a bookseller at Parnassus Books. I've taught kids to read, helped them find books they love, sold books, and now I organize book data.
 
-:computer: **Frontend:** HTML, CSS, Javascript, React
+### What I work with
+- **At work:** C#/.NET, PostgreSQL, Docker, Kubernetes, Azure, Azure DevOps, OpenTelemetry, Grafana, ONIX 3.0/3.1
+- **On my own:** TypeScript, Astro, Playwright, GitHub Actions, Claude Code
 
-:computer: **Backend:** Python, Django
-
-:computer: **Databases:** SQLite, PostgreSQL
-
-:computer: **DevOps/Tools:** Docker, Kubernetes, Git
-
-:computer: **Languages:** C#
-
-:blue_book: My capstone project is a book club organizing application - check out bookclub for the back end, and bookclub-client for the front end.
+### Projects
+- **[The Annotated Nashville](https://theannotatednashville.com/)**: a sourced guide to Nashville's bookstores, libraries, readings and writers. Static Astro site in TypeScript, with accessibility and data tests in CI. ([repo](LINK))
+- **Book club app**: my Nashville Software School capstone (2022), with a Python backend ([bookclub](LINK)) and a React frontend ([bookclub-client](LINK)).
 
 :paperclip: https://www.linkedin.com/in/jacqueline-b-gregory/
