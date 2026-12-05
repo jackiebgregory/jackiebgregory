@@ -10,6 +10,6 @@ Before engineering, I spent 15 years as a teacher, school librarian and instruct
 
 ### Projects
 - **[The Annotated Nashville](https://theannotatednashville.com/)**: a sourced guide to Nashville's bookstores, libraries, readings and writers. Static Astro site in TypeScript, with accessibility and data tests in CI. ([repo](LINK))
-- **Book club app**: my Nashville Software School capstone (2022), with a Python backend ([bookclub](LINK)) and a React frontend ([bookclub-client](LINK)).
+- **Book club app**: my Nashville Software School capstone (2022), with a Python backend (https://github.com/jackiebgregory/bookclub) and a React frontend (https://github.com/jackiebgregory/bookclub-client).
 
 :paperclip: https://www.linkedin.com/in/jacqueline-b-gregory/
